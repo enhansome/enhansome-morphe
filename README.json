@@ -15,11 +15,11 @@
             "id": 1104751416,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T16:10:12Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-02T00:18:15Z",
+            "open_issues": 12,
             "owner": "MorpheApp",
             "repo": "morphe-manager",
-            "stars": 11033,
+            "stars": 11086,
             "topics": [
               "android",
               "apk",
@@ -48,7 +48,7 @@
             "open_issues": 3,
             "owner": "MorpheApp",
             "repo": "PotHelper",
-            "stars": 618,
+            "stars": 619,
             "topics": []
           },
           "first_seen": "2026-11-07T13:31:14.356Z"
@@ -70,11 +70,11 @@
                 "id": 1104751416,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:10:12Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-02T00:18:15Z",
+                "open_issues": 12,
                 "owner": "MorpheApp",
                 "repo": "morphe-manager",
-                "stars": 11033,
+                "stars": 11086,
                 "topics": [
                   "android",
                   "apk",
@@ -99,11 +99,11 @@
                 "id": 1104582686,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T17:50:46Z",
+                "last_commit": "2026-12-01T00:28:31Z",
                 "open_issues": 12,
                 "owner": "MorpheApp",
                 "repo": "morphe-desktop",
-                "stars": 880,
+                "stars": 881,
                 "topics": [
                   "android",
                   "apk",
@@ -129,7 +129,7 @@
                 "open_issues": 4,
                 "owner": "MorpheApp",
                 "repo": "morphe-documentation",
-                "stars": 169,
+                "stars": 170,
                 "topics": [
                   "morphe"
                 ]
@@ -152,7 +152,7 @@
                 "open_issues": 4,
                 "owner": "MorpheApp",
                 "repo": "morphe-documentation",
-                "stars": 169,
+                "stars": 170,
                 "topics": [
                   "morphe"
                 ]
@@ -171,7 +171,7 @@
             "open_issues": 4,
             "owner": "MorpheApp",
             "repo": "morphe-documentation",
-            "stars": 169,
+            "stars": 170,
             "topics": [
               "morphe"
             ]
@@ -195,11 +195,11 @@
                 "id": 1104583075,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T19:06:15Z",
-                "open_issues": 557,
+                "last_commit": "2026-12-02T03:29:57Z",
+                "open_issues": 568,
                 "owner": "MorpheApp",
                 "repo": "morphe-patches",
-                "stars": 5275,
+                "stars": 5304,
                 "topics": [
                   "android",
                   "morphe"
@@ -228,7 +228,7 @@
             "language": "Python",
             "license": "Unlicense",
             "last_commit": "2026-11-30T11:01:35Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "Jman-Github",
             "repo": "Patch-Bundle-Registry",
             "stars": 742,
@@ -260,11 +260,11 @@
             "id": 1278644333,
             "language": "Java",
             "license": null,
-            "last_commit": "2026-11-30T06:48:44Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-01T15:19:45Z",
+            "open_issues": 3,
             "owner": "rushiforai",
             "repo": "morphe-archive",
-            "stars": 50,
+            "stars": 51,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:47.153Z"
@@ -302,11 +302,11 @@
             "id": 1274962994,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:46:47Z",
+            "last_commit": "2026-12-01T07:17:39Z",
             "open_issues": 0,
             "owner": "drnx64",
             "repo": "fresh-morphe",
-            "stars": 7,
+            "stars": 8,
             "topics": []
           },
           "first_seen": "2026-09-22T12:01:58.654Z"
@@ -330,10 +330,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-29T18:47:30Z",
-            "open_issues": 6,
+            "open_issues": 8,
             "owner": "timschneeb",
             "repo": "awesome-shizuku",
-            "stars": 11082,
+            "stars": 11092,
             "topics": [
               "adb",
               "android",
@@ -357,7 +357,7 @@
             "id": 1438055569,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:14:02Z",
+            "last_commit": "2026-12-01T00:32:25Z",
             "open_issues": 0,
             "owner": "gojoyadav",
             "repo": "All-About-Morphe",
@@ -370,7 +370,7 @@
       "title": "📚 Other Resources"
     },
     {
-      "description": "Maintained with ❤️ by @nvbangg\n[!NOTE] Sources providing pre-patched APKs are not listed here for safety and liability reasons.If you still want to explore them, see Jman’s list",
+      "description": "Maintained with ❤️ by @nvbangg\n[!NOTE] Sources providing pre-patched APKs are not listed here for safety and liability reasons.If you still want to explore them, see Jman's list",
       "items": [
         {
           "children": [
@@ -387,7 +387,7 @@
                 "language": "Python",
                 "license": "Unlicense",
                 "last_commit": "2026-11-30T11:01:35Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "Jman-Github",
                 "repo": "Patch-Bundle-Registry",
                 "stars": 742,
@@ -420,7 +420,7 @@
                 "language": "Python",
                 "license": "Unlicense",
                 "last_commit": "2026-11-30T11:01:35Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "Jman-Github",
                 "repo": "Patch-Bundle-Registry",
                 "stars": 742,
@@ -450,7 +450,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:42:53.588Z",
+    "last_updated": "2026-12-02T03:31:24.451Z",
     "original_repository_info": {
       "archived": false,
       "description": "Explore all Morphe resources, patch bundles and community projects.",
@@ -458,11 +458,11 @@
       "id": 1219854771,
       "language": "Kotlin",
       "license": "MIT",
-      "last_commit": "2026-11-30T18:02:32Z",
+      "last_commit": "2026-12-02T03:03:06Z",
       "open_issues": 1,
       "owner": "nvbangg",
       "repo": "awesome-morphe",
-      "stars": 543,
+      "stars": 546,
       "topics": [
         "awesome",
         "awesome-list",
@@ -471,7 +471,7 @@
         "morphe-patches"
       ]
     },
-    "original_repository_sha": "8a082ad27362666b43fc497124d552e3e55d159a",
+    "original_repository_sha": "b991542867fb19bc98261a3b175658f0c19b67be",
     "enhanced_repository": "enhansome/enhansome-morphe",
     "enhanced_repository_description": null,
     "title": "Awesome morphe with stars"
