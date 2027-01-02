@@ -4,64 +4,11 @@
       "description": "Official Morphe resources and projects.",
       "items": [
         {
-          "node_type": "item",
-          "title": "morphe-manager",
-          "description": "MorpheApp/morphe-manager",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe app patcher for Android",
-            "homepage": "https://Morphe.software",
-            "id": 1104751416,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-03T00:20:46Z",
-            "open_issues": 9,
-            "owner": "MorpheApp",
-            "repo": "morphe-manager",
-            "stars": 11127,
-            "topics": [
-              "android",
-              "apk",
-              "app",
-              "morphe",
-              "patcher",
-              "patches",
-              "youtube"
-            ]
-          },
-          "first_seen": "2026-08-28T18:59:47.153Z"
-        },
-        {
-          "node_type": "item",
-          "title": "PotHelper",
-          "description": "MorpheApp/PotHelper",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A simple PoToken minter written in Java",
-            "homepage": null,
-            "id": 1348180276,
-            "language": "Java",
-            "license": "Apache-2.0",
-            "last_commit": "2026-10-12T06:44:30Z",
-            "open_issues": 3,
-            "owner": "MorpheApp",
-            "repo": "PotHelper",
-            "stars": 623,
-            "topics": []
-          },
-          "first_seen": "2026-11-07T13:31:14.356Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-documentation",
-          "description": "MorpheApp/morphe-documentation",
           "children": [
             {
               "node_type": "item",
-              "title": "📱 Using Morphe Manager",
-              "description": "Illustrated guides for patching, installing, updating, and customizing on your phone",
+              "title": "morphe-manager",
+              "description": "MorpheApp/morphe-manager",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -70,11 +17,11 @@
                 "id": 1104751416,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-03T00:20:46Z",
-                "open_issues": 9,
+                "last_commit": "2027-01-02T12:08:21Z",
+                "open_issues": 12,
                 "owner": "MorpheApp",
                 "repo": "morphe-manager",
-                "stars": 11127,
+                "stars": 12351,
                 "topics": [
                   "android",
                   "apk",
@@ -89,35 +36,136 @@
             },
             {
               "node_type": "item",
-              "title": "💻 Using Morphe Desktop",
-              "description": "Using Morphe Desktop with a computer",
+              "title": "morphe-patches-template",
+              "description": "MorpheApp/morphe-patches-template",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Morphe desktop patching tool",
-                "homepage": "https://Morphe.software",
-                "id": 1104582686,
+                "description": "Repo template for creating and releasing custom Morphe patches",
+                "homepage": null,
+                "id": 1106401682,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T22:59:41Z",
-                "open_issues": 9,
+                "last_commit": "2027-01-02T07:52:05Z",
+                "open_issues": 1,
                 "owner": "MorpheApp",
-                "repo": "morphe-desktop",
-                "stars": 885,
+                "repo": "morphe-patches-template",
+                "stars": 194,
                 "topics": [
                   "android",
-                  "apk",
-                  "cli",
-                  "morphe"
+                  "morphe",
+                  "morphe-patches"
                 ]
               },
-              "first_seen": "2026-09-07T13:00:12.814Z"
+              "first_seen": "2027-01-02T14:00:13.590Z"
             },
             {
               "node_type": "item",
-              "title": "Troubleshooting and Frequently asked questions",
+              "title": "morphe-documentation",
               "description": "MorpheApp/morphe-documentation",
-              "children": [],
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "📱 Using Morphe Manager",
+                  "description": "Illustrated guides for patching, installing, updating, and customizing on your phone",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Morphe app patcher for Android",
+                    "homepage": "https://Morphe.software",
+                    "id": 1104751416,
+                    "language": "Kotlin",
+                    "license": "GPL-3.0",
+                    "last_commit": "2027-01-02T12:08:21Z",
+                    "open_issues": 12,
+                    "owner": "MorpheApp",
+                    "repo": "morphe-manager",
+                    "stars": 12351,
+                    "topics": [
+                      "android",
+                      "apk",
+                      "app",
+                      "morphe",
+                      "patcher",
+                      "patches",
+                      "youtube"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T18:59:47.153Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "💻 Using Morphe Desktop",
+                  "description": "Using Morphe Desktop with a computer",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Morphe desktop patching tool",
+                    "homepage": "https://Morphe.software",
+                    "id": 1104582686,
+                    "language": "Kotlin",
+                    "license": "GPL-3.0",
+                    "last_commit": "2027-01-02T13:41:21Z",
+                    "open_issues": 3,
+                    "owner": "MorpheApp",
+                    "repo": "morphe-desktop",
+                    "stars": 995,
+                    "topics": [
+                      "android",
+                      "apk",
+                      "cli",
+                      "morphe"
+                    ]
+                  },
+                  "first_seen": "2026-09-07T13:00:12.814Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Troubleshooting and Frequently asked questions",
+                  "description": "MorpheApp/morphe-documentation",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "General documentation about Morphe",
+                    "homepage": "https://Morphe.software",
+                    "id": 1106402083,
+                    "language": null,
+                    "license": null,
+                    "last_commit": "2026-12-09T18:47:43Z",
+                    "open_issues": 4,
+                    "owner": "MorpheApp",
+                    "repo": "morphe-documentation",
+                    "stars": 182,
+                    "topics": [
+                      "morphe"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T18:59:47.153Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "🛠️ Morphe Development",
+                  "description": "Setting up a development environment for Morphe and creating patches",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "General documentation about Morphe",
+                    "homepage": "https://Morphe.software",
+                    "id": 1106402083,
+                    "language": null,
+                    "license": null,
+                    "last_commit": "2026-12-09T18:47:43Z",
+                    "open_issues": 4,
+                    "owner": "MorpheApp",
+                    "repo": "morphe-documentation",
+                    "stars": 182,
+                    "topics": [
+                      "morphe"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T18:59:47.153Z"
+                }
+              ],
               "repo_info": {
                 "archived": false,
                 "description": "General documentation about Morphe",
@@ -125,34 +173,11 @@
                 "id": 1106402083,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-10-28T12:17:53Z",
+                "last_commit": "2026-12-09T18:47:43Z",
                 "open_issues": 4,
                 "owner": "MorpheApp",
                 "repo": "morphe-documentation",
-                "stars": 170,
-                "topics": [
-                  "morphe"
-                ]
-              },
-              "first_seen": "2026-08-28T18:59:47.153Z"
-            },
-            {
-              "node_type": "item",
-              "title": "🛠️ Morphe Development",
-              "description": "Setting up a development environment for Morphe and creating patches",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "General documentation about Morphe",
-                "homepage": "https://Morphe.software",
-                "id": 1106402083,
-                "language": null,
-                "license": null,
-                "last_commit": "2026-10-28T12:17:53Z",
-                "open_issues": 4,
-                "owner": "MorpheApp",
-                "repo": "morphe-documentation",
-                "stars": 170,
+                "stars": 182,
                 "topics": [
                   "morphe"
                 ]
@@ -160,54 +185,9 @@
               "first_seen": "2026-08-28T18:59:47.153Z"
             }
           ],
-          "repo_info": {
-            "archived": false,
-            "description": "General documentation about Morphe",
-            "homepage": "https://Morphe.software",
-            "id": 1106402083,
-            "language": null,
-            "license": null,
-            "last_commit": "2026-10-28T12:17:53Z",
-            "open_issues": 4,
-            "owner": "MorpheApp",
-            "repo": "morphe-documentation",
-            "stars": 170,
-            "topics": [
-              "morphe"
-            ]
-          },
-          "first_seen": "2026-08-28T18:59:47.153Z"
-        },
-        {
-          "node_type": "group",
-          "title": "PotHelper Guide - YouTube playback with no spoofing required",
           "description": null,
-          "children": [
-            {
-              "node_type": "item",
-              "title": "[NOTE] PotHelper is now failing for most users, use spoof streams again",
-              "description": "MorpheApp/morphe-patches",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Morphe Patches",
-                "homepage": "https://Morphe.software",
-                "id": 1104583075,
-                "language": "Java",
-                "license": "GPL-3.0",
-                "last_commit": "2026-12-03T07:40:23Z",
-                "open_issues": 574,
-                "owner": "MorpheApp",
-                "repo": "morphe-patches",
-                "stars": 5341,
-                "topics": [
-                  "android",
-                  "morphe"
-                ]
-              },
-              "first_seen": "2026-08-29T12:49:28.344Z"
-            }
-          ]
+          "node_type": "group",
+          "title": "GitHub"
         }
       ],
       "title": "✅ Official"
@@ -227,11 +207,11 @@
             "id": 792505279,
             "language": "Python",
             "license": "Unlicense",
-            "last_commit": "2026-11-30T11:01:35Z",
-            "open_issues": 1,
+            "last_commit": "2027-01-02T12:01:59Z",
+            "open_issues": 0,
             "owner": "Jman-Github",
             "repo": "Patch-Bundle-Registry",
-            "stars": 745,
+            "stars": 769,
             "topics": [
               "api",
               "database",
@@ -260,32 +240,11 @@
             "id": 1278644333,
             "language": "Java",
             "license": null,
-            "last_commit": "2026-12-02T21:14:10Z",
-            "open_issues": 3,
+            "last_commit": "2027-01-02T05:55:54Z",
+            "open_issues": 5,
             "owner": "rushiforai",
             "repo": "morphe-archive",
-            "stars": 52,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T18:59:47.153Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Revanced External Bundles",
-          "description": "brosssh/revanced-external-bundles",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🔍 Collection of external ReVanced/Morphe bundles",
-            "homepage": "https://revanced-external-bundles.brosssh.com",
-            "id": 1117426197,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-10-08T01:55:16Z",
-            "open_issues": 2,
-            "owner": "brosssh",
-            "repo": "revanced-external-bundles",
-            "stars": 46,
+            "stars": 62,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:47.153Z"
@@ -302,11 +261,11 @@
             "id": 1274962994,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T07:17:39Z",
+            "last_commit": "2026-12-27T21:09:49Z",
             "open_issues": 0,
             "owner": "drnx64",
             "repo": "fresh-morphe",
-            "stars": 8,
+            "stars": 12,
             "topics": []
           },
           "first_seen": "2026-09-22T12:01:58.654Z"
@@ -329,11 +288,11 @@
             "id": 548171339,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T18:47:30Z",
-            "open_issues": 9,
+            "last_commit": "2027-01-02T02:22:18Z",
+            "open_issues": 24,
             "owner": "timschneeb",
             "repo": "awesome-shizuku",
-            "stars": 11107,
+            "stars": 11526,
             "topics": [
               "adb",
               "android",
@@ -357,7 +316,7 @@
             "id": 1438055569,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T09:38:56Z",
+            "last_commit": "2027-01-01T19:10:49Z",
             "open_issues": 0,
             "owner": "gojoyadav",
             "repo": "All-About-Morphe",
@@ -370,14 +329,14 @@
       "title": "📚 Other Resources"
     },
     {
-      "description": "Maintained with ❤️ by @nvbangg\n[!NOTE] Sources providing pre-patched APKs are not listed here for safety and liability reasons.If you still want to explore them, see Jman's list",
+      "description": "Maintained with ❤️ by @nvbangg\n[!NOTE] Sources providing pre-patched APKs are not listed here for safety and liability reasons.If you still want to explore them, see Jman's list.",
       "items": [
         {
           "children": [
             {
               "node_type": "item",
               "title": "Patch data is automatically aggregated from nvbangg's custom sources",
-              "description": ", Morphe Community Patches, Patch Bundle Registry and Morphe Archive.",
+              "description": ", Morphe Community Patches, Patch Bundle Registry and searches on GitHub, GitLab and Codeberg.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -386,44 +345,11 @@
                 "id": 792505279,
                 "language": "Python",
                 "license": "Unlicense",
-                "last_commit": "2026-11-30T11:01:35Z",
-                "open_issues": 1,
+                "last_commit": "2027-01-02T12:01:59Z",
+                "open_issues": 0,
                 "owner": "Jman-Github",
                 "repo": "Patch-Bundle-Registry",
-                "stars": 745,
-                "topics": [
-                  "api",
-                  "database",
-                  "graphql",
-                  "koltin",
-                  "morphe",
-                  "python",
-                  "reseam",
-                  "rest-api",
-                  "revanced",
-                  "revanced-extended",
-                  "revanced-patches"
-                ]
-              },
-              "first_seen": "2026-08-28T18:59:47.153Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Bundle parser is adapted from Jman's Patch Bundle Registry",
-              "description": "to fit this project and Morphe.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Patch bundle registry for ReVanced, Morphe, and Reseam, with searchable patches, app compatibility, historical releases, prereleases, and changelogs retrievable through a REST and GraphQL API plus a user friendly frontend.",
-                "homepage": "https://patch-bundles.jmancentral.com",
-                "id": 792505279,
-                "language": "Python",
-                "license": "Unlicense",
-                "last_commit": "2026-11-30T11:01:35Z",
-                "open_issues": 1,
-                "owner": "Jman-Github",
-                "repo": "Patch-Bundle-Registry",
-                "stars": 745,
+                "stars": 769,
                 "topics": [
                   "api",
                   "database",
@@ -450,19 +376,19 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T08:13:04.393Z",
+    "last_updated": "2027-01-02T14:00:13.590Z",
     "original_repository_info": {
       "archived": false,
-      "description": "Explore all Morphe resources, patch bundles and community projects.",
-      "homepage": "https://awesome-morphe.pages.dev/",
+      "description": "Explore all patches, resources and tools from the Morphe community.",
+      "homepage": "https://awesome-morphe.pages.dev",
       "id": 1219854771,
-      "language": "Kotlin",
+      "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-12-03T07:23:10Z",
-      "open_issues": 0,
+      "last_commit": "2027-01-02T12:01:28Z",
+      "open_issues": 3,
       "owner": "nvbangg",
       "repo": "awesome-morphe",
-      "stars": 552,
+      "stars": 590,
       "topics": [
         "awesome",
         "awesome-list",
@@ -471,7 +397,7 @@
         "morphe-patches"
       ]
     },
-    "original_repository_sha": "7e6ae73562e54e5b5ecb767f6d6af52ebcb00c9f",
+    "original_repository_sha": "351aca70df38a9e508c0b0773110c00ee85b292c",
     "enhanced_repository": "enhansome/enhansome-morphe",
     "enhanced_repository_description": null,
     "title": "Awesome morphe with stars"

@@ -1,6 +1,22 @@
 # Awesome morphe with stars
 
-<h1 align="center"><img src="web/public/assets/favicon.svg" width="30" height="30"/> <a href="https://github.com/nvbangg/awesome-morphe">Awesome Morphe</a></h1>
+<p align="center">
+  <a href="https://github.com/nvbangg/awesome-morphe">
+    <img src="web/public/assets/readme-banner.png" alt="Awesome Morphe" width="600" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nvbangg/awesome-morphe"><img src="https://img.shields.io/badge/GitHub-24292F?logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://awesome-morphe.pages.dev/"><img src="https://img.shields.io/badge/Website-1E5AA8?logo=google-chrome&logoColor=white" alt="Website" /></a>
+  <a href="https://t.me/awesome_morphe"><img src="https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <br />
+  <a href="https://github.com/nvbangg/awesome-morphe/issues/new?template=add-bundle.yml"><img src="https://img.shields.io/badge/Add_Bundle-10B981?logo=github&logoColor=white" alt="Add Bundle" /></a>
+  <a href="https://github.com/nvbangg/awesome-morphe/releases"><img src="https://img.shields.io/badge/Releases-6E40C9?logo=github&logoColor=white" alt="Releases" /></a>
+  <a href="https://awesome-morphe.pages.dev/bundles.json"><img src="https://img.shields.io/badge/Catalog_JSON-00AFAE?logo=json&logoColor=white" alt="Catalog JSON" /></a>
+  <a href="https://github.com/nvbangg/awesome-morphe/pkgs/container/morphe-bundle-parser"><img src="https://img.shields.io/badge/Morphe_Bundle_Parser-2496ED?logo=docker&logoColor=white" alt="Morphe Bundle Parser" /></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Docs-475569?logo=readthedocs&logoColor=white" alt="Docs" /></a>
+</p>
 
 ### 🔗 Jump to:
 
@@ -10,26 +26,24 @@
 * [🔍 Patch Indexes](#patch-indexes)
 * [⬇️ Download Helpers](#download-helpers)
 * [📚 Other Resources](#other-resources)
-* [🛠️ Other Projects](#other-projects)
+* [🛠️ Other Tools and Projects](#other-tools-and-projects)
 * [ℹ️ About](#about)
 
 ### 🔥 Feature Highlights
 
-* 🌐 A curated list of [Morphe](https://morphe.software) resources and community projects.
-* 🔍 An interactive [website](https://awesome-morphe.pages.dev/) to explore all patch bundles from the Morphe community, with data aggregated automatically.
-* 🔔 Automatic notifications via the [Telegram channel](https://t.me/awesome_morphe) whenever there's a new update.
-* 🛡️ Automated filtering of taken-down or unavailable bundles, along with detection of archived or renamed repositories.
-* 🧩 Automated fallback parsing from `.mpp` files whenever `patches-list.json` is missing, invalid, or has a version mismatch.
+* A curated list of resources, tools and projects from the [Morphe](https://morphe.software) community.
+* An interactive [website](https://awesome-morphe.pages.dev/) to explore all patches, with data aggregated automatically and unavailable bundles filtered out.
+* Daily notifications via the [Telegram channel](https://t.me/awesome_morphe) for new updates.
+* Parsing `.mpp` files into `patches-list.json` using [Morphe Bundle Parser](https://github.com/nvbangg/awesome-morphe/pkgs/container/morphe-bundle-parser).
 
 ### 📬 Contributing
 
-* To add or remove a bundle source, please submit a [Bundle Request](https://github.com/nvbangg/awesome-morphe/issues/new?template=bundle-request.yml).
-* To add, remove, or update a resource or project in the README, please submit a [README Request](https://github.com/nvbangg/awesome-morphe/issues/new?template=readme-request.yml).
-* For any other issues or suggestions, feel free to [open a new issue](https://github.com/nvbangg/awesome-morphe/issues/new).
+* To add a Morphe patch source to the website, please submit an [Add Bundle](https://github.com/nvbangg/awesome-morphe/issues/new?template=add-bundle.yml) issue. It will be added automatically and synced on the next scheduled run.
+* For any other issues or suggestions, feel free to [open a new issue](https://github.com/nvbangg/awesome-morphe/issues/new?template=general.yml).
 * Contributions and [pull requests](https://github.com/nvbangg/awesome-morphe/pulls) are always welcome!
 
 > \[!NOTE]
-> 📖 For project workflows and documentation, see [CONTRIBUTING.md](CONTRIBUTING.md).
+> 📖 For project documentation, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ***
 
@@ -44,21 +58,24 @@
 
 Official Morphe resources and projects.
 
-[![Website](https://img.shields.io/badge/Website-morphe.software-gray?logo=google-chrome\&logoColor=white\&labelColor=4285F4)](https://morphe.software)　[![Website](https://img.shields.io/badge/Website-morphe--patches.software-gray?logo=google-chrome\&logoColor=white\&labelColor=4285F4)](https://morphe-patches.software)　[![Crowdin](https://img.shields.io/badge/Crowdin-morphe-gray?logo=crowdin\&logoColor=white\&labelColor=2E3340)](https://crowdin.com/project/morphe)　[![OpenCollective](https://img.shields.io/badge/OpenCollective-morpheapp-gray?logo=opencollective\&logoColor=white\&labelColor=4773AC)](https://opencollective.com/morpheapp)　[![X](https://img.shields.io/badge/Twitter-%40MorpheApp-gray?logo=x\&logoColor=white\&labelColor=24292F)](https://x.com/MorpheApp)
+[![Website](https://img.shields.io/badge/Website-morphe.software-gray?logo=google-chrome\&logoColor=white\&labelColor=4285F4)](https://morphe.software)　[![GitHub](https://img.shields.io/badge/GitHub-MorpheApp-gray?logo=github\&logoColor=white\&labelColor=24292F)](https://github.com/MorpheApp)　[![Reddit](https://img.shields.io/badge/Reddit-r%2FMorpheApp-gray?logo=reddit\&logoColor=white\&labelColor=FF4500)](https://www.reddit.com/r/MorpheApp)　[![Website](https://img.shields.io/badge/Website-morphe--patches.software-gray?logo=google-chrome\&logoColor=white\&labelColor=4285F4)](https://morphe-patches.software)　[![X](https://img.shields.io/badge/Twitter-%40MorpheApp-gray?logo=x\&logoColor=white\&labelColor=24292F)](https://x.com/MorpheApp)　[![Crowdin](https://img.shields.io/badge/Crowdin-morphe-gray?logo=crowdin\&logoColor=white\&labelColor=2E3340)](https://crowdin.com/project/morphe)　[![OpenCollective](https://img.shields.io/badge/OpenCollective-morpheapp-gray?logo=opencollective\&logoColor=white\&labelColor=4773AC)](https://opencollective.com/morpheapp)
 
-### <a id="official-github"></a> [![GitHub](https://img.shields.io/badge/GitHub-MorpheApp-gray?logo=github\&labelColor=24292F)](https://github.com/MorpheApp)
+### <a id="official-github"></a> GitHub
 
-* [![Morphe Manager](https://img.shields.io/badge/%F0%9F%92%8A%20Morphe%20Manager-gray)](https://github.com/MorpheApp/morphe-manager) ⭐ 11,127 | 🐛 9 | 🌐 Kotlin | 📅 2026-12-03　[![MicroG RE](https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20MicroG%20RE-gray)](https://github.com/MorpheApp/MicroG-RE) ⭐ 6,764 | 🐛 31 | 🌐 Java | 📅 2026-12-02　[![Morphe Desktop](https://img.shields.io/badge/%F0%9F%92%BB%20Morphe%20Desktop-gray)](https://github.com/MorpheApp/morphe-desktop) ⭐ 885 | 🐛 9 | 🌐 Kotlin | 📅 2026-12-02　[![Morphe Patches](https://img.shields.io/badge/%F0%9F%A7%A9%20Morphe%20Patches-gray)](https://github.com/MorpheApp/morphe-patches) ⭐ 5,341 | 🐛 574 | 🌐 Java | 📅 2026-12-03　
-* [![PoToken Helper](https://img.shields.io/badge/%F0%9F%92%BC%20PoToken%20Helper-gray)](https://github.com/MorpheApp/PotHelper) ⭐ 623 | 🐛 3 | 🌐 Java | 📅 2026-10-12　[![Morphe Patches Template](https://img.shields.io/badge/%F0%9F%91%8B%F0%9F%A7%A9%20Morphe%20Patches%20Template-gray)](https://github.com/MorpheApp/morphe-patches-template) ⭐ 162 | 🐛 1 | 🌐 Kotlin | 📅 2026-12-02　[![Morphe Patcher](https://img.shields.io/badge/%F0%9F%92%89%20Morphe%20Patcher-gray)](https://github.com/MorpheApp/morphe-patcher) ⭐ 275 | 🐛 8 | 🌐 Kotlin | 📅 2026-12-02　[![Morphe Patches Library](https://img.shields.io/badge/%F0%9F%93%9A%20Morphe%20Patches%20Library-gray)](https://github.com/MorpheApp/morphe-patches-library) ⭐ 41 | 🐛 0 | 🌐 Java | 📅 2026-12-02　[![Morphe Patches Gradle plugin](https://img.shields.io/badge/%F0%9F%90%98%20Morphe%20Patches%20Gradle%20plugin-gray)](https://github.com/MorpheApp/morphe-patches-gradle-plugin) ⭐ 13 | 🐛 4 | 🌐 Kotlin | 📅 2026-12-01　[![Morphe Website](https://img.shields.io/badge/%F0%9F%8C%90%20Morphe%20Website-gray)](https://github.com/MorpheApp/morphe-website) ⭐ 32 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01　[![Morphe Branding](https://img.shields.io/badge/%C2%A9%EF%B8%8F%20Branding-gray)](https://github.com/MorpheApp/morphe-branding) ⭐ 11 | 🐛 3 | 📅 2026-05-25　[![jadb](https://img.shields.io/badge/jadb-gray)](https://github.com/MorpheApp/jadb) ⭐ 3 | 🐛 0 | 🌐 Java | 📅 2026-05-04　[![Morphe JVM](https://img.shields.io/badge/Morphe%20JVM-gray)](https://github.com/MorpheApp/morphe-jvm) ⭐ 5 | 🐛 0 | 🌐 Shell | 📅 2026-12-02　[![Find Smali Usages](https://img.shields.io/badge/%F0%9F%94%8E%20Find%20Smali%20Usages-gray)](https://github.com/MorpheApp/find-smali-usages-plugin) ⭐ 1 | 🐛 0 | 🌐 Java | 📅 2026-11-28　
-* [![Morphe Documentation](https://img.shields.io/badge/%F0%9F%97%84%20Morphe%20Documentation-gray)](https://github.com/MorpheApp/morphe-documentation) ⭐ 170 | 🐛 4 | 📅 2026-10-28
-  * [📱 Using Morphe Manager](https://github.com/MorpheApp/morphe-manager/blob/main/docs/README.md) ⭐ 11,127 | 🐛 9 | 🌐 Kotlin | 📅 2026-12-03: Illustrated guides for patching, installing, updating, and customizing on your phone
-  * [💻 Using Morphe Desktop](https://github.com/MorpheApp/morphe-desktop/blob/main/docs/documentation.md) ⭐ 885 | 🐛 9 | 🌐 Kotlin | 📅 2026-12-02: Using Morphe Desktop with a computer
-  * [Troubleshooting and Frequently asked questions](https://github.com/MorpheApp/morphe-documentation/blob/main/docs/morphe-resources/troubleshooting_questions.md) ⭐ 170 | 🐛 4 | 📅 2026-10-28
-  * [🛠️ Morphe Development](https://github.com/MorpheApp/morphe-documentation/blob/main/docs/morphe-development/README.md) ⭐ 170 | 🐛 4 | 📅 2026-10-28: Setting up a development environment for Morphe and creating patches
+* [![Morphe Manager](https://img.shields.io/badge/%F0%9F%92%8A%20Morphe%20Manager-gray)](https://github.com/MorpheApp/morphe-manager) ⭐ 12,351 | 🐛 12 | 🌐 Kotlin | 📅 2027-01-02　[![Morphe MicroG](https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20Morphe%20MicroG-gray)](https://github.com/MorpheApp/morphe-microg) ⭐ 7,843 | 🐛 26 | 🌐 Java | 📅 2027-01-02　[![Morphe Desktop](https://img.shields.io/badge/%F0%9F%92%BB%20Morphe%20Desktop-gray)](https://github.com/MorpheApp/morphe-desktop) ⭐ 995 | 🐛 3 | 🌐 Kotlin | 📅 2027-01-02　[![Morphe Patches](https://img.shields.io/badge/%F0%9F%A7%A9%20Morphe%20Patches-gray)](https://github.com/MorpheApp/morphe-patches) ⭐ 6,045 | 🐛 497 | 🌐 Java | 📅 2027-01-02
+* [![Morphe Patches Template](https://img.shields.io/badge/%F0%9F%91%8B%F0%9F%A7%A9%20Morphe%20Patches%20Template-gray)](https://github.com/MorpheApp/morphe-patches-template) ⭐ 194 | 🐛 1 | 🌐 Kotlin | 📅 2027-01-02　[![Morphe Patcher](https://img.shields.io/badge/%F0%9F%92%89%20Morphe%20Patcher-gray)](https://github.com/MorpheApp/morphe-patcher) ⭐ 313 | 🐛 5 | 🌐 Kotlin | 📅 2027-01-02　[![Morphe Patches Library](https://img.shields.io/badge/%F0%9F%93%9A%20Morphe%20Patches%20Library-gray)](https://github.com/MorpheApp/morphe-patches-library) ⭐ 48 | 🐛 0 | 🌐 Java | 📅 2027-01-02　[![Morphe Patches Gradle plugin](https://img.shields.io/badge/%F0%9F%90%98%20Morphe%20Patches%20Gradle%20plugin-gray)](https://github.com/MorpheApp/morphe-patches-gradle-plugin) ⭐ 14 | 🐛 0 | 🌐 Kotlin | 📅 2027-01-02　[![Morphe Website](https://img.shields.io/badge/%F0%9F%8C%90%20Morphe%20Website-gray)](https://github.com/MorpheApp/morphe-website) ⭐ 38 | 🐛 1 | 🌐 JavaScript | 📅 2027-01-02　[![Morphe Branding](https://img.shields.io/badge/%C2%A9%EF%B8%8F%20Branding-gray)](https://github.com/MorpheApp/morphe-branding) ⭐ 11 | 🐛 3 | 📅 2026-05-25　[![jadb](https://img.shields.io/badge/jadb-gray)](https://github.com/MorpheApp/jadb) ⭐ 3 | 🐛 0 | 🌐 Java | 📅 2026-05-04　[![Morphe JVM](https://img.shields.io/badge/Morphe%20JVM-gray)](https://github.com/MorpheApp/morphe-jvm) ⭐ 7 | 🐛 0 | 🌐 Shell | 📅 2026-12-31　[![Find Smali Usages](https://img.shields.io/badge/%F0%9F%94%8E%20Find%20Smali%20Usages-gray)](https://github.com/MorpheApp/find-smali-usages-plugin) ⭐ 1 | 🐛 0 | 🌐 Java | 📅 2026-11-28　[![libass-jni](https://img.shields.io/badge/libass--jni-gray)](https://github.com/MorpheApp/libass-jni) ⭐ 0 | 🐛 0 | 🌐 C | 📅 2026-12-09
+* [![Morphe Documentation](https://img.shields.io/badge/%F0%9F%97%84%20Morphe%20Documentation-gray)](https://github.com/MorpheApp/morphe-documentation) ⭐ 182 | 🐛 4 | 📅 2026-12-09
+  * [📱 Using Morphe Manager](https://github.com/MorpheApp/morphe-manager/blob/main/docs/README.md) ⭐ 12,351 | 🐛 12 | 🌐 Kotlin | 📅 2027-01-02: Illustrated guides for patching, installing, updating, and customizing on your phone
+  * [💻 Using Morphe Desktop](https://github.com/MorpheApp/morphe-desktop/blob/main/docs/documentation.md) ⭐ 995 | 🐛 3 | 🌐 Kotlin | 📅 2027-01-02: Using Morphe Desktop with a computer
+  * [Troubleshooting and Frequently asked questions](https://github.com/MorpheApp/morphe-documentation/blob/main/docs/morphe-resources/troubleshooting_questions.md) ⭐ 182 | 🐛 4 | 📅 2026-12-09
+  * [🛠️ Morphe Development](https://github.com/MorpheApp/morphe-documentation/blob/main/docs/morphe-development/README.md) ⭐ 182 | 🐛 4 | 📅 2026-12-09: Setting up a development environment for Morphe and creating patches
 
-<!-- [![Morphe Library](https://img.shields.io/badge/%F0%9F%93%9A%20Morphe%20Library-gray)](https://github.com/MorpheApp/morphe-library)　 -->
+<!-- 
+[![Morphe Library](https://img.shields.io/badge/%F0%9F%93%9A%20Morphe%20Library-gray)](https://github.com/MorpheApp/morphe-library)　
+[![PoToken Helper](https://img.shields.io/badge/%F0%9F%92%BC%20PoToken%20Helper-gray)](https://github.com/MorpheApp/PotHelper) 
+-->
 
-### <a id="official-reddit"></a> [![Reddit](https://img.shields.io/badge/Reddit-r%2FMorpheApp-gray?logo=reddit\&logoColor=white\&labelColor=FF4500)](https://www.reddit.com/r/MorpheApp)
+### <a id="official-reddit"></a> Reddit
 
 * [Morphe links, help, guides, and troubleshooting](https://www.reddit.com/r/MorpheApp/comments/1pverk7/morphe_links_help_guides_and_troubleshooting/)
   * [If you have playback issues](https://www.reddit.com/r/MorpheApp/comments/1pverk7/comment/oag938k/)
@@ -67,33 +84,39 @@ Official Morphe resources and projects.
   * [Download original apks using Morphe Helper](https://www.reddit.com/r/MorpheApp/s/L5rR9BUzFq)
 * [How to request app patches](https://www.reddit.com/r/MorpheApp/comments/1vmfizy/how_to_request_app_patches/)
 * [Morphe Desktop - Cross-Platform GUI & CLI for Patching Android Apps](https://www.reddit.com/r/MorpheApp/comments/1y20w17/morphe_desktop_crossplatform_gui_cli_for_patching/)
-* [PotHelper Guide - YouTube playback with no spoofing required](https://www.reddit.com/r/MorpheApp/comments/1w0o641/pothelper_is_here_youtube_playback_with_no/)
-  * \[NOTE] [PotHelper is now failing for most users, use spoof streams again](https://github.com/MorpheApp/morphe-patches/issues/327#issuecomment-5793074122) ⭐ 5,341 | 🐛 574 | 🌐 Java | 📅 2026-12-03
 * [Regarding the Morphe DMCA](https://www.reddit.com/r/MorpheApp/comments/1s3w1er/regarding_the_morphe_dmca/)
 
-<!-- - [Morphe Desktop (Currently Morphe CLI)](https://www.reddit.com/r/MorpheApp/comments/1rtr3ee/morphe_desktop_currently_morphe_cli/) -->
+<!-- ignore: 
+- [Morphe Desktop (Currently Morphe CLI)](https://www.reddit.com/r/MorpheApp/comments/1rtr3ee/morphe_desktop_currently_morphe_cli/)
+- [How To Patch More Apps With Morphe](https://www.reddit.com/r/MorpheApp/comments/1ta0bek/how_to_patch_more_apps_with_morphe/)
+- [Likes count not showing](https://www.reddit.com/r/MorpheApp/comments/1u4kjms/likes_count_not_showing/)
+-->
 
-<!-- - [How To Patch More Apps With Morphe](https://www.reddit.com/r/MorpheApp/comments/1ta0bek/how_to_patch_more_apps_with_morphe/) -->
-
-<!-- - [Likes count not showing](https://www.reddit.com/r/MorpheApp/comments/1u4kjms/likes_count_not_showing/) -->
+* ~~[PotHelper Guide - YouTube playback with no spoofing required](https://www.reddit.com/r/MorpheApp/comments/1w0o641/pothelper_is_here_youtube_playback_with_no/)~~
+  * [Morphe MicroG 8.0 and the return of PoToken!](https://www.reddit.com/r/MorpheApp/comments/1ysoup0/your_christmas_gift_is_here_morphe_microg_80_and/)
+  <!-- ignore: - [NOTE] [PotHelper is now failing for most users, use spoof streams again](https://github.com/MorpheApp/morphe-patches/issues/327#issuecomment-5793074122)  -->
 
 ## <a id="patch-indexes"></a> 🔍 Patch Indexes
 
 Places to discover Morphe patch sources.
 
-* [Patch Bundle Registry](https://patch-bundles.jmancentral.com/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/Jman-Github/Patch-Bundle-Registry) ⭐ 745 | 🐛 1 | 🌐 Python | 📅 2026-11-30
-* [Morphe Archive](https://rushiforai.github.io/morphe-archive/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/rushiforai/morphe-archive) ⭐ 52 | 🐛 3 | 🌐 Java | 📅 2026-12-02
-* [Revanced External Bundles](https://revanced-external-bundles.brosssh.com/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/brosssh/revanced-external-bundles) ⭐ 46 | 🐛 2 | 🌐 Kotlin | 📅 2026-10-08
-* [Fresh Morphe](https://drnx64.github.io/fresh-morphe/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/drnx64/fresh-morphe) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-12-01
+* [Patch Bundle Registry](https://patch-bundles.jmancentral.com/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/Jman-Github/Patch-Bundle-Registry) ⭐ 769 | 🐛 0 | 🌐 Python | 📅 2027-01-02
+* [Morphe Archive](https://rushiforai.github.io/morphe-archive/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/rushiforai/morphe-archive) ⭐ 62 | 🐛 5 | 🌐 Java | 📅 2027-01-02
+* [Fresh Morphe](https://drnx64.github.io/fresh-morphe/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/drnx64/fresh-morphe) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-12-27
 * [Awesome Morphe Website](https://awesome-morphe.pages.dev/) [![Repo](https://img.shields.io/badge/Repo-black?style=social\&logo=github)](https://github.com/nvbangg/awesome-morphe)
 * [Morphe Community Patches](https://morphe-patches.software/)
 * [MétaMorphe](https://metamorphe.vercel.app/)
 
-<!-- - <details><summary><a href="https://patch-explorer.web.app/">Patch Explorer</a> <a href="https://gitlab.com/Paresh-Maheshwari/patch-explorer"><img src="https://img.shields.io/badge/Repo-black?style=social&logo=gitlab" alt="Repo"></a></summary>
+<!-- - [Morphe Index](https://rugvedexe.github.io/morphe-index/) [![Repo](https://img.shields.io/badge/Repo-black?style=social&logo=github)](https://github.com/rugvedexe/morphe-index) -->
+
+<!-- ignore: - [Revanced External Bundles](https://revanced-external-bundles.brosssh.com/) [![Repo](https://img.shields.io/badge/Repo-black?style=social&logo=github)](https://github.com/brosssh/revanced-external-bundles) -->
+
+<!-- ignore: - <details><summary><a href="https://patch-explorer.web.app/">Patch Explorer</a> <a href="https://gitlab.com/Paresh-Maheshwari/patch-explorer"><img src="https://img.shields.io/badge/Repo-black?style=social&logo=gitlab" alt="Repo"></a></summary>
 
   Alternative: [Patch Explorer](https://paresh-maheshwari.github.io/patch-explorer/) [![Repo](https://img.shields.io/badge/Repo-black?style=social&logo=github)](https://github.com/Paresh-Maheshwari/patch-explorer)
-  </details>
-- [Patch Atlas](https://patch-atlas.vercel.app/) [![Repo](https://img.shields.io/badge/Repo-black?style=social&logo=github)](https://github.com/shakir2117/Patch-Atlas) -->
+  </details> -->
+
+<!-- ignore: - [Patch Atlas](https://patch-atlas.vercel.app/) [![Repo](https://img.shields.io/badge/Repo-black?style=social&logo=github)](https://github.com/shakir2117/Patch-Atlas) -->
 
 <!-- - [Community Patch Space Explorer](https://dmh84.github.io/morphe-space-explorer/) [![Repo](https://img.shields.io/badge/Repo-black?style=social&logo=github)](https://github.com/dmh84/morphe-space-explorer) -->
 
@@ -101,43 +124,53 @@ Places to discover Morphe patch sources.
 
 Helpers for downloading original APKs.
 
-[![rushiranpise/helper-for-morphe](https://github-stats-extended.vercel.app/api/pin?username=rushiranpise\&repo=helper-for-morphe\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/rushiranpise/helper-for-morphe) ⭐ 615 | 🐛 15 | 🌐 Kotlin | 📅 2026-12-02
-[![GeneralZyonix/morphe-download-helper](https://github-stats-extended.vercel.app/api/pin?username=GeneralZyonix\&repo=morphe-download-helper\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/GeneralZyonix/morphe-download-helper) ⭐ 344 | 🐛 12 | 🌐 Java | 📅 2026-12-03
-[![heval99/sideport](https://github-stats-extended.vercel.app/api/pin?username=heval99\&repo=sideport\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/heval99/sideport) ⭐ 39 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-11
+[![GeneralZyonix/morphe-download-helper](https://github-stats-extended.vercel.app/api/pin?username=GeneralZyonix\&repo=morphe-download-helper\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/GeneralZyonix/morphe-download-helper) ⭐ 497 | 🐛 11 | 🌐 Java | 📅 2027-01-02
+[![rushiranpise/helper-for-morphe](https://github-stats-extended.vercel.app/api/pin?username=rushiranpise\&repo=helper-for-morphe\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/rushiranpise/helper-for-morphe) ⭐ 786 | 🐛 15 | 🌐 Kotlin | 📅 2027-01-02
+[![GeneralZyonix/morphe-download-helper-desktop](https://github-stats-extended.vercel.app/api/pin?username=GeneralZyonix\&repo=morphe-download-helper-desktop\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/GeneralZyonix/morphe-download-helper-desktop) ⭐ 5 | 🐛 0 | 🌐 Java | 📅 2026-12-28
+[![JC3901/Morphe-APK-Grabber](https://github-stats-extended.vercel.app/api/pin?username=JC3901\&repo=Morphe-APK-Grabber\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/JC3901/Morphe-APK-Grabber) ⭐ 34 | 🐛 0 | 🌐 Java | 📅 2026-12-23
+[![heval99/sideport](https://github-stats-extended.vercel.app/api/pin?username=heval99\&repo=sideport\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/heval99/sideport) ⭐ 43 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-04
 
 <!-- [![Akash-Sriram/morphe-fetch](https://github-stats-extended.vercel.app/api/pin?username=Akash-Sriram&repo=morphe-fetch&show_owner=true&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Akash-Sriram/morphe-fetch) -->
 
 ## <a id="other-resources"></a> 📚 Other Resources
 
-* [How to install and use Shizuku](https://github.com/timschneeb/awesome-shizuku#shizuku-implementations) ⭐ 11,107 | 🐛 9 | 🌐 Python | 📅 2026-11-29
-* [All About Morphe](https://github.com/gojoyadav/All-About-Morphe) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-12-02
+* [How to install and use Shizuku](https://github.com/timschneeb/awesome-shizuku#shizuku-implementations) ⭐ 11,526 | 🐛 24 | 🌐 Python | 📅 2027-01-02
+* [All About Morphe](https://github.com/gojoyadav/All-About-Morphe) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2027-01-01
 * [Morphe Workspace - A collection of Android apps that complement Morphe](https://www.reddit.com/r/MorpheApp/comments/1wiowwa/morphe_workspace_a_collection_of_android_apps/)
 * [All solutions to bypass Android sideloading restrictions](https://www.reddit.com/r/MorpheApp/comments/1wuusyp/the_first_wave_of_sideloading_restrictions_has/)
 
-<!-- - [Beginner Morphe CLI Guide](https://gist.github.com/akshay-abraham/01d63dc1911a8879943d781efd04ddfe) -->
+<!-- ignore: - [Beginner Morphe CLI Guide](https://gist.github.com/akshay-abraham/01d63dc1911a8879943d781efd04ddfe) -->
 
-## <a id="other-projects"></a> 🛠️ Other Projects
+## <a id="other-tools-and-projects"></a> 🛠️ Other Tools and Projects
 
-[![Paresh-Maheshwari/morphe-ai](https://github-stats-extended.vercel.app/api/pin?username=Paresh-Maheshwari\&repo=morphe-ai\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Paresh-Maheshwari/morphe-ai) ⭐ 211 | 🐛 4 | 🌐 Shell | 📅 2026-09-29
-[![d3ffen/patchit](https://github-stats-extended.vercel.app/api/pin?username=d3ffen\&repo=patchit\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/d3ffen/patchit) ⭐ 163 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-27
-[![SatanMerde/Morphy-Patches-Creator](https://github-stats-extended.vercel.app/api/pin?username=SatanMerde\&repo=Morphy-Patches-Creator\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/SatanMerde/Morphy-Patches-Creator) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-11-15
+[![Paresh-Maheshwari/morphe-ai](https://github-stats-extended.vercel.app/api/pin?username=Paresh-Maheshwari\&repo=morphe-ai\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Paresh-Maheshwari/morphe-ai) ⭐ 232 | 🐛 3 | 🌐 Shell | 📅 2026-09-29
+[![d3ffen/patchit](https://github-stats-extended.vercel.app/api/pin?username=d3ffen\&repo=patchit\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/d3ffen/patchit) ⭐ 183 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-18
+[![metamorphe-labs/Morphy-Patches-Creator](https://github-stats-extended.vercel.app/api/pin?username=metamorphe-labs\&repo=Morphy-Patches-Creator\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/metamorphe-labs/Morphy-Patches-Creator) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-12-24
 [![j0p3s/morphe-json-to-mpp](https://github-stats-extended.vercel.app/api/pin?username=j0p3s\&repo=morphe-json-to-mpp\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/j0p3s/morphe-json-to-mpp) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-11-05
-[![ngocthanhgl/morphe-audit-bot](https://github-stats-extended.vercel.app/api/pin?username=ngocthanhgl\&repo=morphe-audit-bot\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/ngocthanhgl/morphe-audit-bot)
 [![pkok1099/morphe-iconpack](https://github-stats-extended.vercel.app/api/pin?username=pkok1099\&repo=morphe-iconpack\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/pkok1099/morphe-iconpack) ⭐ 5 | 🐛 0 | 📅 2026-10-22
-[![hoo-dles/jadx-morphe](https://github-stats-extended.vercel.app/api/pin?username=hoo-dles\&repo=jadx-morphe\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/hoo-dles/jadx-morphe) ⭐ 19 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-15
-[![crimera/morphe-bytecode](https://github-stats-extended.vercel.app/api/pin?username=crimera\&repo=morphe-bytecode\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/crimera/morphe-bytecode) ⭐ 6 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-14
-[![brosssh/morphe-mcp](https://github-stats-extended.vercel.app/api/pin?username=brosssh\&repo=morphe-mcp\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/brosssh/morphe-mcp) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-06-25
-[![jpa102/morphe\_feature\_flags](https://github-stats-extended.vercel.app/api/pin?username=jpa102\&repo=morphe_feature_flags\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/jpa102/morphe_feature_flags) ⭐ 8 | 🐛 0 | 📅 2026-11-12
-[![Jman-Github/Awesome-Android-Patching](https://github-stats-extended.vercel.app/api/pin?username=Jman-Github\&repo=Awesome-Android-Patching\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Jman-Github/Awesome-Android-Patching) ⭐ 380 | 🐛 0 | 🌐 Python | 📅 2026-12-03
+[![hoo-dles/jadx-morphe](https://github-stats-extended.vercel.app/api/pin?username=hoo-dles\&repo=jadx-morphe\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/hoo-dles/jadx-morphe) ⭐ 20 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-15
+[![piko-org/morphe-bytecode](https://github-stats-extended.vercel.app/api/pin?username=piko-org\&repo=morphe-bytecode\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/piko-org/morphe-bytecode) ⭐ 6 | 🐛 0 | 🌐 Kotlin | 📅 2026-12-25
+[![jpa102/morphe\_feature\_flags](https://github-stats-extended.vercel.app/api/pin?username=jpa102\&repo=morphe_feature_flags\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/jpa102/morphe_feature_flags) ⭐ 11 | 🐛 0 | 📅 2026-12-28
+[![Jman-Github/Awesome-Android-Patching](https://github-stats-extended.vercel.app/api/pin?username=Jman-Github\&repo=Awesome-Android-Patching\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Jman-Github/Awesome-Android-Patching) ⭐ 403 | 🐛 0 | 🌐 Python | 📅 2027-01-01
+[![aaronmurniadi/morphe-autodetach](https://github-stats-extended.vercel.app/api/pin?username=aaronmurniadi\&repo=morphe-autodetach\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/aaronmurniadi/morphe-autodetach) ⭐ 0 | 🐛 0 | 🌐 Shell | 📅 2026-11-23
+[![valonsodev/patch-tools](https://github-stats-extended.vercel.app/api/pin?username=valonsodev\&repo=patch-tools\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/valonsodev/patch-tools) ⭐ 2 | 🐛 0 | 🌐 Rust | 📅 2026-12-06
+[![Parideboy/morphe-source-sync](https://github-stats-extended.vercel.app/api/pin?username=Parideboy\&repo=morphe-source-sync\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Parideboy/morphe-source-sync) ⭐ 6 | 🐛 0 | 🌐 Kotlin | 📅 2026-12-22
+[![AP-Dro1d/Morphe-Mcp](https://github-stats-extended.vercel.app/api/pin?username=AP-Dro1d\&repo=Morphe-Mcp\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/AP-Dro1d/Morphe-Mcp) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-21
+
+<!-- [![brosssh/morphe-mcp](https://github-stats-extended.vercel.app/api/pin?username=brosssh&repo=morphe-mcp&show_owner=true&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/brosssh/morphe-mcp) -->
+
+<!-- [![ngocthanhgl/morphe-audit-bot](https://github-stats-extended.vercel.app/api/pin?username=ngocthanhgl&repo=morphe-audit-bot&show_owner=true&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/ngocthanhgl/morphe-audit-bot) -->
 
 <details>
 <summary>Alternative Patching Tools</summary>
 
-[![holjab/AutoMorph](https://github-stats-extended.vercel.app/api/pin?username=holjab\&repo=AutoMorph\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/holjab/AutoMorph) ⭐ 225 | 🐛 8 | 🌐 Python | 📅 2026-12-03
-[![GROWNUPS/Patchium](https://github-stats-extended.vercel.app/api/pin?username=GROWNUPS\&repo=Patchium\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/GROWNUPS/Patchium) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2026-09-30
-[![Jman-Github/Universal-Patch-Manager](https://github-stats-extended.vercel.app/api/pin?username=Jman-Github\&repo=Universal-Patch-Manager\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Jman-Github/Universal-Patch-Manager) ⭐ 1,481 | 🐛 28 | 🌐 Kotlin | 📅 2026-12-03
+[![holjab/AutoMorph](https://github-stats-extended.vercel.app/api/pin?username=holjab\&repo=AutoMorph\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/holjab/AutoMorph) ⭐ 317 | 🐛 18 | 🌐 Python | 📅 2026-12-29
+[![GROWNUPS/Patchium](https://github-stats-extended.vercel.app/api/pin?username=GROWNUPS\&repo=Patchium\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/GROWNUPS/Patchium) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2026-09-30
+[![Jman-Github/Universal-Patch-Manager](https://github-stats-extended.vercel.app/api/pin?username=Jman-Github\&repo=Universal-Patch-Manager\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Jman-Github/Universal-Patch-Manager) ⭐ 1,533 | 🐛 52 | 🌐 Kotlin | 📅 2026-12-24
 [![Xisrr1/Revancify-Xisr](https://github-stats-extended.vercel.app/api/pin?username=Xisrr1\&repo=Revancify-Xisr\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Xisrr1/Revancify-Xisr) ⭐ 136 | 🐛 5 | 🌐 Shell | 📅 2026-11-22
-[![Graywizard888/Enhancify](https://github-stats-extended.vercel.app/api/pin?username=Graywizard888\&repo=Enhancify\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Graywizard888/Enhancify) ⭐ 205 | 🐛 13 | 🌐 Shell | 📅 2026-11-23
+[![Graywizard888/Enhancify](https://github-stats-extended.vercel.app/api/pin?username=Graywizard888\&repo=Enhancify\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Graywizard888/Enhancify) ⭐ 207 | 🐛 13 | 🌐 Shell | 📅 2026-12-06
+[![Okazakee/morphedeck](https://github-stats-extended.vercel.app/api/pin?username=Okazakee\&repo=morphedeck\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/Okazakee/morphedeck) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2027-01-01
+[![xacnio/yamako](https://github-stats-extended.vercel.app/api/pin?username=xacnio\&repo=yamako\&show_owner=true\&theme_light=light_github_repocard\&theme_dark=dark_github_repocard)](https://github.com/xacnio/yamako) ⭐ 10 | 🐛 0 | 🌐 Rust | 📅 2026-12-21
 
 </details>
 
@@ -155,19 +188,23 @@ Maintained with ❤️ by **[@nvbangg](https://github.com/nvbangg)**
 
 > \[!NOTE]
 > Sources providing pre-patched APKs are not listed here for safety and liability reasons.\
-> If you still want to explore them, see [Jman's list](https://github.com/Jman-Github/Awesome-Android-Patching#%EF%B8%8F-builder) ⭐ 380 | 🐛 0 | 🌐 Python | 📅 2026-12-03
+> If you still want to explore them, see [Jman's list](https://github.com/Jman-Github/Awesome-Android-Patching#%EF%B8%8F-builder) ⭐ 403 | 🐛 0 | 🌐 Python | 📅 2027-01-01.
 
 ### ⚠️ Disclaimer
 
-* [This project](https://github.com/nvbangg/awesome-morphe) is not affiliated with [Morphe](https://morphe.software/) or any authors mentioned here.
+* [This project](https://github.com/nvbangg/awesome-morphe) is not affiliated with [Morphe](https://morphe.software) or any authors mentioned here.
 * Only use patch sources or projects you trust. This project is for informational purposes only and is not responsible for any arising issues.
 
 ### 🙏 Credits
 
-* Patch data is automatically aggregated from [nvbangg's custom sources](data/custom.json), [Morphe Community Patches](https://morphe-patches.software), [Patch Bundle Registry](https://github.com/Jman-Github/Patch-Bundle-Registry) ⭐ 745 | 🐛 1 | 🌐 Python | 📅 2026-11-30 and [Morphe Archive](https://github.com/rushiforai/morphe-archive) ⭐ 52 | 🐛 3 | 🌐 Java | 📅 2026-12-02.
-* Bundle parser is adapted from [Jman's Patch Bundle Registry](https://github.com/Jman-Github/Patch-Bundle-Registry) ⭐ 745 | 🐛 1 | 🌐 Python | 📅 2026-11-30 to fit this project and Morphe.
+* Patch data is automatically aggregated from [nvbangg's custom sources](data/custom.json), [Morphe Community Patches](https://morphe-patches.software), [Patch Bundle Registry](https://github.com/Jman-Github/Patch-Bundle-Registry) ⭐ 769 | 🐛 0 | 🌐 Python | 📅 2027-01-02 and searches on [GitHub](https://github.com/search?q=path%3A%2F%5Epatches-bundle%5C.json%24%2F\&type=code), [GitLab](https://gitlab.com/explore/projects?name=morphe) and [Codeberg](https://codeberg.org/explore/repos?q=morphe).
 * Website design is inspired by [Morphe Community Patches](https://morphe-patches.software).
+
+### 📄 License
+
+* This project is licensed under the [MIT License](LICENSE).
+* [`bundle-parser/`](bundle-parser/) and [`ghcr.io/nvbangg/morphe-bundle-parser`](https://github.com/nvbangg/awesome-morphe/pkgs/container/morphe-bundle-parser) are licensed under [GPL-3.0-only](bundle-parser/LICENSE) because they depend on [Morphe Patcher](https://github.com/MorpheApp/morphe-patcher) ⭐ 313 | 🐛 5 | 🌐 Kotlin | 📅 2027-01-02.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
